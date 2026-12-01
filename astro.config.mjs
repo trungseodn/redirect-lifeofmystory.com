@@ -13,7 +13,7 @@ export default defineConfig({
         context: 'server',
         access: 'public',
         optional: true,
-        default: 'https://st.melyweb.net',
+        default: 'https://st.imsb.info',
       },
       SITE_NAME: {
         type: 'string',
